@@ -1,0 +1,90 @@
+[
+  {
+    "titulo": "O Alquimista",
+    "autor": "Paulo Coelho",
+    "ano": 1988,
+    "paginas": 208,
+    "sinopse": "Um jovem pastor viaja em busca de um tesouro.",
+    "preco": 38.61
+  },
+  {
+    "titulo": "A Culpa é das Estrelas",
+    "autor": "John Green",
+    "ano": 2012,
+    "paginas": 313,
+    "sinopse": "História de amor entre dois adolescentes com câncer.",
+    "preco": 35.91
+  },
+  {
+    "titulo": "Percy Jackson e o Ladrão de Raios",
+    "autor": "Rick Riordan",
+    "ano": 2005,
+    "paginas": 400,
+    "sinopse": "Um garoto descobre que é filho de um deus grego.",
+    "preco": 41.31
+  },
+  {
+    "titulo": "O Sol é Para Todos",
+    "autor": "Harper Lee",
+    "ano": 1960,
+    "paginas": 336,
+    "sinopse": "Uma criança aprende sobre justiça e preconceito.",
+    "preco": 34.65
+  },
+  {
+    "titulo": "O Nome do Vento",
+    "autor": "Patrick Rothfuss",
+    "ano": 2007,
+    "paginas": 662,
+    "sinopse": "A história do lendário mago Kvothe.",
+    "preco": 53.91
+  },
+  {
+    "titulo": "O Menino do Pijama Listrado",
+    "autor": "John Boyne",
+    "ano": 2006,
+    "paginas": 224,
+    "sinopse": "Amizade entre dois meninos durante a Segunda Guerra.",
+    "preco": 33.21
+  },
+  {
+    "titulo": "E o Vento Levou",
+    "autor": "Margaret Mitchell",
+    "ano": 1936,
+    "paginas": 1037,
+    "sinopse": "História de amor durante a Guerra Civil Americana.",
+    "preco": 71.91
+  },
+  {
+    "titulo": "O Morro dos Ventos Uivantes",
+    "autor": "Emily Brontë",
+    "ano": 1847,
+    "paginas": 416,
+    "sinopse": "Uma história intensa de amor e vingança.",
+    "preco": 40.41
+  },
+  {
+    "titulo": "A Revolução dos Bichos",
+    "autor": "George Orwell",
+    "ano": 1945,
+    "paginas": 152,
+    "sinopse": "Os animais tomam conta da fazenda.",
+    "preco": 26.91
+  },
+  {
+    "titulo": "It: A Coisa",
+    "autor": "Stephen King",
+    "ano": 1986,
+    "paginas": 1104,
+    "sinopse": "Um grupo de crianças enfrenta um palhaço aterrorizante.",
+    "preco": 62.91
+  },
+  {
+    "titulo": "Duna",
+    "autor": "Frank Herbert",
+    "ano": 1965,
+    "paginas": 412,
+    "sinopse": "História no planeta deserto.",
+    "preco": 61.11
+  }
+]
